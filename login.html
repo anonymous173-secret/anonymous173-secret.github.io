@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+<h2>Login Page</h2>
+
+<input type="text" id="username" placeholder="Username"><br><br>
+<input type="password" id="password" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<p id="message"></p>
+
+<script>
+function login() {
+    var user = document.getElementById("username").value;
+    var pass = document.getElementById("password").value;
+
+    // simple check
+    if (user === "testing" && pass === "testpass") {
+        window.location.href = "home.html";
+    } else {
+        document.getElementById("message").innerText = "Wrong username or password!";
+    }
+}
+</script>
+
+</body>
+</html>
